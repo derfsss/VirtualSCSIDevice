@@ -2,11 +2,18 @@
 
 A VirtIO SCSI block device driver for AmigaOS 4.1 Final Edition running in QEMU virtual machines.
 
-**Status:** Beta (v1.12) — boot-drive capable; validated on QEMU Pegasos2, AmigaOne, and SAM460ex.
+> **This project is archived and no longer maintained.** Its successor is
+> the Rust virtioscsi.device in
+> **[VirtioRust](https://github.com/derfsss/VirtioRust)**
+> (`drivers/virtio-scsi`): a drop-in replacement with the same name,
+> loaded from the Kickstart, which boots the system disk and is much faster
+> on random I/O. Download it from the
+> [virtioscsi.device 1.2 release](https://github.com/derfsss/VirtioRust/releases/tag/virtioscsi-v1.2).
+> The Rust driver has so far been tested on QEMU's AmigaOne machine; this
+> C driver (below) remains available for reference, and in its releases,
+> for the Pegasos II and Sam460ex machines it was validated on.
 
-> ⚠️ **Beta — actively under development.** Expect bugs and rough
-> edges; do not rely on it for anything important. Use at your own
-> risk.
+**Status:** Beta (v1.12), final — boot-drive capable; validated on QEMU Pegasos2, AmigaOne, and SAM460ex.
 
 ---
 
